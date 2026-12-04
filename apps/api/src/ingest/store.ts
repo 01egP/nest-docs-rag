@@ -1,5 +1,5 @@
 /**
- * One table per embedding model (ADR-001): vectors of different models live in different spaces
+ * One table per embedding model: vectors of different models live in different spaces
  * and often have different lengths, so they never share a column.
  *
  * Indexing is a sync, not an append: a chunk is identified by the hash of what gets embedded, so a

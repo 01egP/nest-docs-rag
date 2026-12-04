@@ -1,7 +1,7 @@
 /**
  * Vector search over one model's chunk table: the k nearest chunks by cosine similarity.
  * Whether the best hit is good enough to answer is decided by the caller against a per-model
- * threshold (ADR-002) — the search itself always returns up to k rows.
+ * threshold; the search itself always returns up to k rows.
  *
  * The docs repeat themselves (tutorials and recipes retell the core pages, a long section is
  * split into several chunks), so the raw nearest neighbours tend to fill all k slots with one

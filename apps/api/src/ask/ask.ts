@@ -1,5 +1,5 @@
 /**
- * Question → grounded answer with citations (ADR-002):
+ * Question → grounded answer with citations:
  *
  * 1. Embed the question, search the chunk table (reranked, one chunk per section).
  * 2. Best hit below the threshold → "not in the docs" right away; the LLM is not called. Cheap and

@@ -73,7 +73,7 @@ export interface ThresholdSuggestion {
 }
 
 /**
- * Pick a "not in the docs" threshold from top scores (ADR-002). With an eval set this small it is
+ * Pick a "not in the docs" threshold from top scores. With an eval set this small it is
  * a starting point to sanity-check, not a tuned value.
  */
 export function suggestThreshold(
