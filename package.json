@@ -21,11 +21,17 @@
     "db:reset": "docker compose down -v && docker compose up -d",
     "db:logs": "docker compose logs -f postgres",
     "db:psql": "docker compose exec postgres sh -c 'psql -U \"$POSTGRES_USER\" -d \"$POSTGRES_DB\"'",
+    "lint": "eslint --max-warnings 0 --report-unused-disable-directives .",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@typescript/native": "npm:typescript@^7.1.2",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
     "prettier": "^3.10.1",
-    "typescript": "^7.0.2"
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "typescript-eslint": "^8.77.0"
   }
 }

@@ -107,7 +107,7 @@ export function parseAnswer(text: string, sourceCount: number): ParsedAnswer {
     .replace(/[ \t]{2,}/g, ' ')
     .trim();
   const inText = [...answer.matchAll(/\[(\d+)\]/g)].map((m) => Number(m[1]));
-  const listed = Array.isArray(raw.citations) ? raw.citations : [];
+  const listed: unknown[] = Array.isArray(raw.citations) ? raw.citations : [];
   const citations = [...new Set([...listed, ...inText])].filter(valid);
 
   return { answerable: raw.answerable, answer, citations };
