@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import type { Embedder, GenerateRequest, Generator } from '../providers/types.js';
+import type { GenerateRequest, Generator } from '../providers/types.js';
 import {
   ask,
   askStream,
@@ -117,8 +117,8 @@ function deps(modelAnswer: object, overrides: Partial<AskDeps> = {}) {
       model: 'e',
       dimensions: 3,
       embed: async () => [[1, 0, 0]],
-    } as Embedder,
-    generator: { id: 'fake:g', model: 'g', generate } as Generator,
+    },
+    generator: { id: 'fake:g', model: 'g', generate },
     reranker: null,
     minScore: 0.5,
     ...overrides,

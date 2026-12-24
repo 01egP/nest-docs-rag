@@ -391,7 +391,7 @@ Each run is saved to `reports/eval/<table>[__<variant>].json` (git-ignored); the
 non-default search setting (`raw`, `p2`, `rr`, `n20`). `npm run eval -- --report` prints all saved
 runs as one Markdown table.
 
-`npm test`, `npm run typecheck`, `npm run format:check` — the usual checks.
+`npm test`, `npm run typecheck`, `npm run lint`, `npm run format:check` — the usual checks.
 
 ## Limitations
 

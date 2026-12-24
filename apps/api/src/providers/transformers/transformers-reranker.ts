@@ -45,8 +45,8 @@ export class TransformersReranker implements Reranker {
         max_length: MAX_TOKENS,
       });
       // One logit per pair ("relevant"); sigmoid maps it to [0, 1] as in the model card.
-      const { logits } = await model(inputs);
-      scores.push(sigmoid((logits.data as Float32Array)[0]!));
+      const { logits } = (await model(inputs)) as { logits: { data: Float32Array } };
+      scores.push(sigmoid(logits.data[0]!));
     }
     return scores;
   }

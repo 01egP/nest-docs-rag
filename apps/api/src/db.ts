@@ -12,6 +12,7 @@ export function createPool(config: Config): pg.Pool {
     max: 5,
     // Teach node-postgres to read the `vector` type as number[]. `onConnect` is awaited before the
     // client is handed out; a plain 'connect' listener is not, and its query races the caller's.
+    // eslint-disable-next-line @typescript-eslint/no-misused-promises -- typed as void, but pg awaits it
     onConnect: (client) => pgvector.registerTypes(client),
   });
   return pool;
